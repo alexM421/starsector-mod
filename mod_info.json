@@ -1,0 +1,9 @@
+
+{
+    "id": "alexmod",
+    "name": "Alex Mod",
+    "author": "Alex",
+    "version": "0.1.0",
+    "description": "My first Starsector mod.",
+    "gameVersion": "0.98.5a-RC10"
+}
